@@ -1,0 +1,10 @@
+{
+  "custom.fireflies": {
+    "sounds": [
+      {
+        "name": "custom/fireflies",
+        "stream": true
+      }
+    ]
+  }
+}
